@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exercício 06 - Formulário DOM</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 480px; margin: 40px auto; }
+    .campo { margin-bottom: 12px; display: flex; flex-direction: column; }
+    #mensagem { margin-top: 16px; padding: 10px; border-radius: 4px; font-weight: bold; }
+    .sucesso { background-color: #d4edda; color: #155724; }
+    .erro { background-color: #f8d7da; color: #721c24; }
+  </style>
+</head>
+<body>
+  <h1>Cadastro (Exercício 06)</h1>
+  <form id="formCadastro" novalidate>
+    <div class="campo">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" placeholder="Digite seu nome" />
+    </div>
+    <div class="campo">
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" placeholder="seuemail@dominio.com" />
+    </div>
+    <button type="submit">Enviar</button>
+  </form>
+
+  <div id="mensagem" role="alert"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
